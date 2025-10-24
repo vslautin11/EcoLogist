@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EcoLogist.Views.DriverTaskDetailPage"
+             Title="Выполнение задания">
+
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="15">
+            <Label Text="{Binding Address}" FontSize="18" FontAttributes="Bold"/>
+            <Label Text="{Binding Driver}" FontSize="16"/>
+            <Label Text="{Binding Date, StringFormat='{0:dd.MM.yyyy HH:mm}'}" FontSize="14"/>
+            <Label Text="{Binding Status}" TextColor="Blue" FontSize="14"/>
+
+            <BoxView Color="Gray" HeightRequest="1" Margin="0,10,0,10"/>
+
+            <Label Text="Заполненность контейнера (%)" FontAttributes="Bold"/>
+            <Slider x:Name="fillSlider" Minimum="0" Maximum="100" Value="0"/>
+            <Label x:Name="fillPercentageLabel" Text="0%" HorizontalOptions="Center"/>
+
+            <Label Text="Инциденты" FontAttributes="Bold" Margin="0,20,0,0"/>
+            <Picker x:Name="incidentPicker" Title="Выберите инцидент">
+                <Picker.Items>
+                    <x:String>Нет инцидентов</x:String>
+                    <x:String>Переполнение</x:String>
+                    <x:String>Нет проезда</x:String>
+                    <x:String>Поврежден контейнер</x:String>
+                    <x:String>Другое</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Button x:Name="startButton" Text="Начать задание" Clicked="OnStartClicked" BackgroundColor="#2196F3" TextColor="White"/>
+            <Button x:Name="completeButton" Text="Завершить задание" Clicked="OnCompleteClicked" BackgroundColor="#4CAF50" TextColor="White" IsVisible="false"/>
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

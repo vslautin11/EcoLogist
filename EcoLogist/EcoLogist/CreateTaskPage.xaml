@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EcoLogist.Views.CreateTaskPage"
+             Title="Создание задания">
+
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="15">
+            <Label Text="Выберите водителя" FontAttributes="Bold"/>
+            <Picker x:Name="driverPicker" Title="Водитель">
+                <Picker.Items>
+                    <x:String>Водитель Иванов</x:String>
+                    <x:String>Водитель Сидоров</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Label Text="Адрес" FontAttributes="Bold"/>
+            <Entry x:Name="addressEntry" Placeholder="Введите адрес"/>
+
+            <Label Text="Дата и время" FontAttributes="Bold"/>
+            <DatePicker x:Name="datePicker"/>
+            <TimePicker x:Name="timePicker"/>
+
+            <Label Text="Заметки" FontAttributes="Bold"/>
+            <Editor x:Name="notesEditor" HeightRequest="80" Placeholder="Дополнительная информация"/>
+
+            <Button Text="Создать задание" Clicked="OnCreateClicked" BackgroundColor="#4CAF50" TextColor="White"/>
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

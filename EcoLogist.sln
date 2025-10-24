@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EcoLogist.Android", "EcoLogist\EcoLogist.Android\EcoLogist.Android.csproj", "{AA47EC59-119A-4FFA-8BC5-AA3A925C332A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EcoLogist", "EcoLogist\EcoLogist\EcoLogist.csproj", "{A1D44C3E-DA94-4E60-A839-9243F55C394B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AA47EC59-119A-4FFA-8BC5-AA3A925C332A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA47EC59-119A-4FFA-8BC5-AA3A925C332A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA47EC59-119A-4FFA-8BC5-AA3A925C332A}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{AA47EC59-119A-4FFA-8BC5-AA3A925C332A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA47EC59-119A-4FFA-8BC5-AA3A925C332A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA47EC59-119A-4FFA-8BC5-AA3A925C332A}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{A1D44C3E-DA94-4E60-A839-9243F55C394B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1D44C3E-DA94-4E60-A839-9243F55C394B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1D44C3E-DA94-4E60-A839-9243F55C394B}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{A1D44C3E-DA94-4E60-A839-9243F55C394B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1D44C3E-DA94-4E60-A839-9243F55C394B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1D44C3E-DA94-4E60-A839-9243F55C394B}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A78DF3AE-90E6-4197-830A-2CBAB23DD8AB}
+	EndGlobalSection
+EndGlobal

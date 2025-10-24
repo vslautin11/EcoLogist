@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<TabbedPage xmlns="http://xamarin.com/schemas/2014/forms"
+            xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+            x:Class="EcoLogist.Views.DriverMainPage"
+            Title="Задания водителя">
+
+    <ContentPage Title="Мои задания">
+        <ContentPage.ToolbarItems>
+            <ToolbarItem Text="Выход" Clicked="OnLogoutClicked"/>
+        </ContentPage.ToolbarItems>
+
+        <StackLayout>
+            <ListView x:Name="tasksListView" ItemSelected="OnTaskSelected" HasUnevenRows="True">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <ViewCell>
+                            <StackLayout Padding="15" Spacing="5">
+                                <Label Text="{Binding Address}" FontAttributes="Bold" FontSize="16"/>
+                                <Label Text="{Binding Date, StringFormat='{0:dd.MM.yyyy HH:mm}'}" FontSize="14"/>
+                                <Label Text="{Binding Status}" TextColor="Gray" FontSize="12"/>
+                                <BoxView Color="LightGray" HeightRequest="1" Margin="0,5,0,0"/>
+                            </StackLayout>
+                        </ViewCell>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+        </StackLayout>
+    </ContentPage>
+
+    <ContentPage Title="Статистика">
+        <StackLayout Padding="20">
+            <Label Text="Моя статистика" FontSize="20" FontAttributes="Bold" HorizontalOptions="Center"/>
+
+            <Frame BackgroundColor="#E8F5E8" Margin="0,20,0,0">
+                <StackLayout>
+                    <Label Text="Всего выполнено заданий" FontSize="14"/>
+                    <Label x:Name="completedTasksLabel" Text="0" FontSize="24" FontAttributes="Bold" HorizontalOptions="Center"/>
+                </StackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="#FFF3E0" Margin="0,10,0,0">
+                <StackLayout>
+                    <Label Text="Задания в работе" FontSize="14"/>
+                    <Label x:Name="inProgressLabel" Text="0" FontSize="24" FontAttributes="Bold" HorizontalOptions="Center"/>
+                </StackLayout>
+            </Frame>
+        </StackLayout>
+    </ContentPage>
+</TabbedPage>

@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EcoLogist.Views.TaskDetailPage"
+             Title="Детали задания">
+
+    <StackLayout Padding="20" Spacing="10">
+        <Label Text="{Binding Address}" FontSize="18" FontAttributes="Bold"/>
+        <Label Text="{Binding Driver}" FontSize="16"/>
+        <Label Text="{Binding Date, StringFormat='{0:dd.MM.yyyy HH:mm}'}" FontSize="14"/>
+        <Label Text="{Binding Status}" TextColor="Blue" FontSize="14"/>
+        <Label Text="{Binding Notes}" FontSize="14"/>
+
+        <BoxView Color="Gray" HeightRequest="1" Margin="0,10,0,10"/>
+
+        <Label Text="Заполненность контейнера:" FontAttributes="Bold"/>
+        <Label Text="{Binding FillPercentage, StringFormat='{0}%'}" FontSize="16"/>
+
+        <Label Text="Инцидент:" FontAttributes="Bold"/>
+        <Label Text="{Binding Incident}" FontSize="16"/>
+
+        <Button Text="Связаться с водителем" Clicked="OnContactDriverClicked" BackgroundColor="#2196F3" TextColor="White" Margin="0,20,0,0"/>
+    </StackLayout>
+</ContentPage>
